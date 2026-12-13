@@ -39,7 +39,7 @@ It's possible to use it together or integrate it with [![Domoticz](https://img.s
 * Node-red Dashboard 2.0 control and Cards
 * 15min time interval price control configurable on engine tab
 * Tomorrow graph with engine settings applied 
-* Schedule-Register-Control via modbus
+* Native Schedule-Register-Control via modbus
 * Strategy Decision Card: Shows the various modes eg Charge from grid or Charge PV or hold (price based mode)
 
 Multi-battery support: Tested with up to 3 Marstek batteries. The modular Node-RED architecture can potentially support additional batteries by duplicating the corresponding Modbus and control branches. Configurations with more than 3 batteries have not yet been tested.
