@@ -42,7 +42,7 @@ It's possible to use it together or integrate it with [![Domoticz](https://img.s
 * Native Schedule-Register-Control via modbus
 * Strategy Decision Card: Shows the various modes eg Charge from grid or Charge PV or hold (price based mode)
 
-Multi-battery support: Tested with up to 3 Marstek batteries. The modular Node-RED architecture can potentially support additional batteries by duplicating the corresponding Modbus and control branches. Configurations with more than 3 batteries have not yet been tested.
+Multi-battery support: Tested with up to 3 Marstek batteries. The modular Node-RED architecture can support additional batteries by duplicating the corresponding Modbus and control branches. Configurations with more than 3 batteries have not yet been tested.
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/01040a8d-65e8-453a-a692-12febb5c4f76" />
 
